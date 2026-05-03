@@ -1,0 +1,39 @@
+<resources>
+    <string name="app_name">Calculadora 5 pantalles</string>
+
+    <string name="main_title">Calculadora de 5 operacions</string>
+    <string name="main_subtitle">Tria una operació per començar</string>
+    <string name="main_button_sum">Suma</string>
+    <string name="main_button_subtract">Resta</string>
+    <string name="main_button_multiply">Multiplicació</string>
+    <string name="main_button_divide">Divisió</string>
+    <string name="main_button_exponent">Exponent</string>
+
+    <string name="operation_sum">Suma</string>
+    <string name="operation_subtract">Resta</string>
+    <string name="operation_multiply">Multiplicació</string>
+    <string name="operation_divide">Divisió</string>
+    <string name="operation_exponent">Exponent</string>
+
+    <string name="operation_instructions">Escriu dos nombres entre -99999 i 99999</string>
+    <string name="number_one_hint">Primer número</string>
+    <string name="number_two_hint">Segon número</string>
+    <string name="calculate_button">Calcular</string>
+    <string name="back_button">Tornar al menú principal</string>
+    <string name="result_label">Resultat</string>
+    <string name="result_placeholder">—</string>
+    <string name="toggle_style_hint">Toca l’estrella per canviar color i tipografia</string>
+    <string name="menu_sum">Suma</string>
+    <string name="menu_subtract">Resta</string>
+    <string name="menu_multiply">Multiplicació</string>
+    <string name="menu_divide">Divisió</string>
+    <string name="menu_exponent">Exponent</string>
+
+    <string name="error_required">Has d’escriure un número</string>
+    <string name="error_range">El número ha d’estar entre -99999 i 99999</string>
+    <string name="error_invalid">Introdueix un número enter vàlid</string>
+    <string name="error_division_by_zero">No es pot dividir per zero</string>
+    <string name="error_result_too_large">El resultat és massa gran per mostrar-lo</string>
+    <string name="operation_prefix">Operació: %1$s</string>
+    <string name="result_prefix">Resultat: %1$s</string>
+</resources>

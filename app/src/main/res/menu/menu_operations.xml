@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+
+    <item
+        android:id="@+id/menu_sum"
+        android:icon="@android:drawable/ic_input_add"
+        android:title="@string/menu_sum"
+        app:showAsAction="always" />
+
+    <item
+        android:id="@+id/menu_subtract"
+        android:icon="@android:drawable/ic_menu_revert"
+        android:title="@string/menu_subtract"
+        app:showAsAction="always" />
+
+    <item
+        android:id="@+id/menu_multiply"
+        android:icon="@android:drawable/ic_menu_crop"
+        android:title="@string/menu_multiply"
+        app:showAsAction="always" />
+
+    <item
+        android:id="@+id/menu_divide"
+        android:icon="@android:drawable/ic_menu_manage"
+        android:title="@string/menu_divide"
+        app:showAsAction="never" />
+
+    <item
+        android:id="@+id/menu_exponent"
+        android:icon="@android:drawable/ic_menu_info_details"
+        android:title="@string/menu_exponent"
+        app:showAsAction="never" />
+
+</menu>
+
